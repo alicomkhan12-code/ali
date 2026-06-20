@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  /* Custom Neon/Cyber Colors */
+  --color-game-dark: #0a0a14;
+  --color-game-card: #151525;
+  --color-game-accent: #3b82f6;
+  --color-game-neon-blue: #00f0ff;
+  --color-game-neon-pink: #ff007f;
+  --color-game-neon-gold: #ffaa00;
+  --color-game-neon-green: #39ff14;
+}
+
+/* Base custom styles to reinforce the gaming aesthetic */
+body {
+  background-color: var(--color-game-dark);
+  color: #e2e8f0;
+  font-family: var(--font-sans);
+}
+
+/* Custom glow effects */
+.glow-blue {
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+}
+
+.glow-pink {
+  text-shadow: 0 0 10px rgba(255, 0, 127, 0.5);
+}
+
+.border-glow-blue {
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.15);
+}
+
+.border-glow-pink {
+  box-shadow: 0 0 15px rgba(255, 0, 127, 0.15);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #252545;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00f0ff;
+}
+

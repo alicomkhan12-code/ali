@@ -1,0 +1,6 @@
+{
+  "name": "PC Shortcuts & GTA Cheats Library",
+  "description": "A comprehensive database of PC keyboard shortcuts and GTA V, IV, and Vice City cheat codes designed for gamers and power users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
